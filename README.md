@@ -12,7 +12,7 @@ Dynamic Island — невеликий інтерактивний остріве�
 
 [**Завантажити Dynamic Island для Windows**](https://github.com/XNDRSl/dynamic-island-releases/releases/latest)
 
-Завантажте `DynamicIsland-Setup-0.1.0.exe` з розділу Assets та запустіть інсталятор.
+Завантажте `DynamicIsland-Setup-0.1.1.exe` з розділу Assets та запустіть інсталятор.
 
 Програма встановлюється для поточного користувача. Видалити її можна через звичайні налаштування Windows.
 
@@ -43,8 +43,8 @@ Dynamic Island — невеликий інтерактивний остріве�
 ## Системні вимоги
 
 - Windows 10 (1809 або новіша) / Windows 11.
-- Встановлений .NET Framework.
-- [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) для ChatGPT та Gemini.
+- Setup автоматично перевіряє .NET Framework і WebView2 та встановлює відсутні компоненти через інтернет.
+- Якщо WebView2 не вдалося завантажити, повторно запустіть Setup з інтернетом для роботи ChatGPT та Gemini.
 - Інтернет для роботи перекладача та ШІ.
 
 ## Що варто знати
