@@ -12,7 +12,7 @@ Dynamic Island — невеликий інтерактивний остріве�
 
 [**Завантажити Dynamic Island для Windows**](https://github.com/XNDRSl/dynamic-island-releases/releases/latest)
 
-Завантажте `DynamicIsland-Setup-0.1.2.exe` з розділу Assets та запустіть інсталятор.
+Завантажте `DynamicIsland-Setup-0.1.3.exe` з розділу Assets та запустіть інсталятор.
 
 Програма встановлюється для поточного користувача. Видалити її можна через звичайні налаштування Windows.
 
